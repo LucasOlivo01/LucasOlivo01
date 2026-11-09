@@ -30,4 +30,4 @@ Disponibilidad inmediata, preferentemente remoto.
 ## 📫 Contacto
 
 - ✉️ lucasgolivo2001@gmail.com
-- 💼 [linkedin.com/in/LucasOlivo](https://www.linkedin.com/in/LucasOlivo)
+- 💼 [Lucas Gabriel Olivo](https://www.linkedin.com/in/lucas-gabriel-olivo-85a3b1224)
