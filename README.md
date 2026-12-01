@@ -1,4 +1,4 @@
-# Hola, soy Lucas Gabriel Olivo 👋
+# Hola, soy Lucas Gabriel Olivo 
 
 **Analista en Computación | Backend Developer Jr. | Estudiante de Lic. en Ciencias de la Computación (UNRC)**
 
